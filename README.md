@@ -1,24 +1,12 @@
-# NX Play 🎮
+# NX Play — V0.2 beta
 
-An original AirConsole-inspired browser arcade. **V0.1** includes an animated responsive game library and a playable 2-player local **Neon Pong** game.
+Browser arcade with Neon Pong, local two-player mode, Easy/Medium/Hard bot mode and QR phone pairing.
 
 ## Play
-Open `index.html` in a modern browser, or visit the GitHub Pages deployment once enabled. Player 1 uses **W/S**, Player 2 uses **↑/↓**; touch buttons are also available. First to 7 wins. Space pauses.
+Visit https://ns-matrix.github.io/nx-play/ after deployment. Select Play Now, then choose a mode. Local controls: W/S and arrow keys. Bot mode: W/S or player 1 touch buttons. Phone mode: click Pair Phones, scan the player-specific QR links, then start the match on the host. Phones send up/down input via WebRTC using PeerJS public signaling. Reconnect is attempted automatically. Internet and compatible network conditions are required; restrictive networks may require a TURN server. Pairing links contain random session tokens; share only with intended players.
 
-## Current scope
-- Original dark/neon arcade interface
-- Responsive game library and local two-player Pong
-- Pausing, scoring, collision and restart
-- GitHub Pages deployment workflow
+## Status
+Prototype; cross-device browser tests and live deployment verification are pending. Supabase is not connected; no persistent scores or accounts. Racing and Tank Arena are placeholders. The sound toggle is visual only. GitHub Pages hosts the static frontend; no dedicated game server is deployed.
 
-## Next milestones (not implemented)
-- Supabase project, schema, auth and secure room membership
-- QR room pairing and mobile-as-controller real-time play
-- Server validation / game authority for multiplayer sessions
-- Racing, tank, snake, quiz and other original games
-- E2E multiplayer browser tests
-
-**Important:** This version is a local two-player prototype. It does not yet pair phones to another screen or connect to Supabase. GitHub Pages only hosts static files; Supabase backend configuration and credentials must be supplied separately. Never put Supabase service-role/secret keys in browser code.
-
-## Deployment
-Go to **Settings → Pages → Build and deployment → Source: GitHub Actions**. The workflow at `.github/workflows/pages.yml` deploys on pushes to `main`. Expected URL: https://ns-matrix.github.io/nx-play/
+## Deploy
+Settings → Pages → Source: GitHub Actions. The included workflow deploys main.
