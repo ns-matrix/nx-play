@@ -13,5 +13,11 @@
     "bot": true,
     "screen": "games/racing/screen.html",
     "minPlayers": 1
+  },
+  {
+    "id": "snake",
+    "name": "Snake Arena",
+    "players": 5,
+    "minPlayers": 1
   }
 ]
