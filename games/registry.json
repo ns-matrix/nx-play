@@ -8,9 +8,10 @@
   },
   {
     "id": "racing",
-    "name": "Turbo Rush",
-    "players": 2,
+    "name": "NX Speedway",
+    "players": 5,
     "bot": true,
-    "screen": "games/racing/screen.html"
+    "screen": "games/racing/screen.html",
+    "minPlayers": 1
   }
 ]
