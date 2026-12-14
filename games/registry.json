@@ -1,0 +1,16 @@
+[
+  {
+    "id": "pong",
+    "name": "Neon Pong",
+    "players": 2,
+    "bot": true,
+    "screen": "games/pong/screen.html"
+  },
+  {
+    "id": "racing",
+    "name": "Turbo Rush",
+    "players": 2,
+    "bot": true,
+    "screen": "games/racing/screen.html"
+  }
+]
