@@ -16,3 +16,6 @@ Scan the PC room QR, select an available avatar, enter a nickname and tap Next. 
 The controller rotates 90 degrees in portrait and uses a horizontal layout in landscape. Drag the joystick to move; release to center. Jump launches upward, Crush accelerates descent, Roll increases movement speed. Haptics depend on browser support. The browser game is an original JS recreation inspired by Crush and Roll, not a port of Somnolent Team's Unity binaries. No Windows bridge is needed for the browser version. The legacy bridge is optional and untested.
 
 [Play NX Play](https://ns-matrix.github.io/nx-play/)
+
+## V3.2 arena update
+Three levels: Neon Gardens, Lava Foundry and Frozen Citadel. BOMB throws a timed projectile in the facing direction; 2.5-second cooldown, opponent knockback and 15 points per hit. Each arena lasts up to 45 seconds. Scores carry across levels. The older three-button illustration does not yet show BOMB.
